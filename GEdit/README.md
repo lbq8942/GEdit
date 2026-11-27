@@ -126,8 +126,8 @@ pip install -r requirements.txt
 
 Place dataset files under <code>data/raw/</code>. The default registry includes:
 
-- <code>multi_counterfact_20877.json</code>
-- <code>zsre_mend_eval_19086.json</code>
+- <code>multi_counterfact_10000.json</code>
+- <code>zsre_mend_eval_10000.json</code>
 
 Local checkpoints can be placed in the sibling <code>llms/</code> directory using the paths in <code>main.py</code>. If a local checkpoint is absent, GEdit falls back to the Hugging Face model identifier. The first run computes or loads the pretrained key means and second moments under <code>cache/stats/</code>.
 
@@ -138,7 +138,7 @@ Example: 10,000 sequential CounterFact edits on LLaMA3-8B-Instruct:
 ~~~bash
 python main.py \
   llms=llama3-8b \
-  data=multi_counterfact_20877 \
+  data=multi_counterfact_10000 \
   num_edits=10000 \
   gpu=0 \
   bs=1 \
@@ -166,7 +166,7 @@ Model-specific defaults are defined in <code>configs/algs/gedit.yaml</code>. The
 ~~~bash
 python main.py \
   llms=gpt2-xl \
-  data=multi_counterfact_20877 \
+  data=multi_counterfact_10000 \
   num_edits=100 \
   bs=1 \
   algs.prior_rank=0.7 \
