@@ -1,5 +1,7 @@
 # GEdit
 
+**2026/09/25 Paper accepted to NeurIPS 2026.** 🎉
+
 This repository provides the official implementation and code for the paper **"Editing Large Language Models with Geometry-Aware Regularization"**.
 
 GEdit is a geometry-aware method for knowledge editing in large language models. It protects the core subspace of pretrained knowledge and adjusts regularization according to the editability of each request.
